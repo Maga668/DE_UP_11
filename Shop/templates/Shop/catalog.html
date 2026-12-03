@@ -1,0 +1,30 @@
+{% extends "Shop/base.html" %}
+
+{% block content %}
+<h2>Каталог снаряжения</h2>
+
+<div>
+    {% for item in items %}
+        <div>
+            
+            {% if item.picture %}
+                <img src="/media/{{ item.picture }}" width="80" height="80" 
+                     onerror="this.src='/static/resources/picture.png'">
+            {% else %}
+                <img src="/static/resources/picture.png" width="80" height="80">
+            {% endif %}
+            
+            <div>
+                <h3>{{ item.factory }} | {{ item.name }}</h3>
+                <p>{{ item.category }}</p>
+            </div>
+
+            <p>Материал: {{ item.material }}</p>
+            <p>Наличие: {{ item.label }} ({{ item.total }} шт.)</p>
+            <p>Цена: {{ item.price|floatformat:2 }} руб.</p>
+        </div>
+    {% empty %}
+        <p>Товаров пока нет.</p>
+    {% endfor %}
+</div>
+{% endblock %}

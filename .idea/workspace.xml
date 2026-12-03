@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="babdb8a8-83c8-4bea-ac82-dba51e468a8c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/DE_UP_11.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shop/services/catalog_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shop/services/order_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shop/templates/Shop/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shop/templates/Shop/catalog.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shop/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-001.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-002.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-003.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-004.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-005.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-006.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-007.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-008.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-009.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-010.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-011.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-012.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-013.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-014.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-015.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-016.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-017.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-018.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-019.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-020.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-021.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-022.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-023.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-024.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-025.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-026.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-027.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-028.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-029.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-030.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/TR-031.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reqiurements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.db" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Maga668"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Maga668/DE_UP_11.git",
+    "accountId": "02fac869-0de8-40e5-8519-4ffd3f20d7c8"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3MxZe3TIFUpBABdjDLwOpjRkd9U" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/Murad/Desktop/DE_UP_11/media"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Murad\Desktop\DE_UP_11\media" />
+      <recent name="C:\Users\Murad\Desktop\DE_UP_11\resources" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-5781019d23a5-cbfc7b97e6b2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.28539.58" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="babdb8a8-83c8-4bea-ac82-dba51e468a8c" name="Changes" comment="" />
+      <created>1796294270971</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796294270971</updated>
+    </task>
+    <servers />
+  </component>
+</project>
